@@ -97,7 +97,15 @@ public class HomeActivity extends AppCompatActivity {
         );
 
         menuMural.setOnClickListener(v ->
-                Toast.makeText(this, "Abrir Mural", Toast.LENGTH_SHORT).show());
+
+                startActivity(
+                        new Intent(
+                                HomeActivity.this,
+                                MuralActivity.class
+                        )
+                )
+
+        );
 
         cardLoveLanguage.setOnClickListener(v ->
                 startActivity(new Intent(this, LoveLanguageActivity.class))
